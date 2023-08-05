@@ -3,4 +3,4 @@ Welcome to the Hyperlitica wiki!
 
 ![](https://github.com/AffectAge/Hyperlitica/blob/main/tool.png) gggf
 
- <img src="https://github.com/AffectAge/Hyperlitica/blob/main/tool.png" alt="alt text" width="16" height="16">
+ <img src="https://github.com/AffectAge/Hyperlitica/blob/main/tool.png" alt="alt text" width="16" height="16"> ehhsj hehsj
