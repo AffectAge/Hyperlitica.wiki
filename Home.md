@@ -1,13 +1,15 @@
 # Welcome to the Hyperlitica Wiki
 
+[![Hyperlitica Logo](https://www.example.com/hyperlitica-logo.png)](https://www.example.com)
+
 ## Table of Contents
 
-1. [About Hyperlitica](#about-hyperlitica)
-2. [Game Mechanics](#game-mechanics)
-3. [Items](#items)
-4. [Community](#community)
-5. [Contributors](#contributors)
-6. [Resources](#resources)
+- [![About Hyperlitica](https://www.example.com/about-hyperlitica.png)](#about-hyperlitica)
+- [![Game Mechanics](https://www.example.com/game-mechanics.png)](#game-mechanics)
+- [![Items](https://www.example.com/items.png)](#items)
+- [![Community](https://www.example.com/community.png)](#community)
+- [![Contributors](https://www.example.com/contributors.png)](#contributors)
+- [![Resources](https://www.example.com/resources.png)](#resources)
 
 ## About Hyperlitica
 
@@ -21,14 +23,7 @@ In this section, you can find detailed information about the game's mechanics, i
 
 Here is an overview of the game controls:
 
-| Key         | Function           |
-|-------------|--------------------|
-| W           | Move Forward       |
-| A           | Move Left          |
-| S           | Move Backward      |
-| D           | Move Right         |
-| Spacebar    | Jump               |
-| E           | Interact           |
+[![Controls Image](https://www.example.com/controls.png)](https://www.example.com/controls-page.md)
 
 ### Gameplay Tips
 
@@ -41,11 +36,7 @@ Learn about the various items and equipment available in Hyperlitica, including 
 
 ### Weapons
 
-| Weapon Name  | Damage   | Description                  |
-|--------------|----------|------------------------------|
-| Sword        | 10-20    | A versatile melee weapon.    |
-| Bow          | 5-15     | Ideal for long-range attacks.|
-| Staff        | 15-25    | Wield powerful magic spells.  |
+[![Weapons Image](https://www.example.com/weapons.png)](https://www.example.com/weapons-page.md)
 
 ## Community
 
@@ -68,3 +59,9 @@ Here are some useful resources for Hyperlitica players:
 - [Download the Game](https://www.example.com/download)
 - [FAQ](FAQ.md)
 - [Terms of Service](Terms.md)
+
+---
+
+**NB: This is a Markdown-based approach for GitHub wikis. Images are linked to different pages or sections.**
+
+[![GitHub Logo](https://github.com/images/logo.png)](https://github.com)
