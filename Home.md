@@ -1,22 +1,11 @@
-# Hyperlitica Wiki
+<includeonly><div style="{{#if:{{{w|}}}|width:{{{w|}}};}} columns:{{{3|100px}}} {{{2|3}}}; column-gap: {{{4|10px}}};-webkit-columns:{{{3|100px}}} {{{2|3}}}; -webkit-column-gap: {{{4|10px}}};-moz-columns:{{{3|100px}}} {{{2|3}}}; -moz-column-gap: {{{4|10px}}};">{{{1}}}</div></includeonly>
 
-## Welcome
-[![Hyperlitica Logo](https://www.example.com/hyperlitica-logo.png)](https://www.example.com)  
-**Hyperlitica: Explore the Unknown!**
+== Usage ==
+```markdown
+<pre>
+{{MultiColumn|
 
-## About this Site
-![Hyperlitica Logo](https://www.example.com/hyperlitica-logo.png)  
-**Hyperlitica** is an adventure and exploration video game developed by an independent game studio. This community wiki's goal is to be a comprehensive resource for **Hyperlitica**, providing information and tips for players, as well as a platform for modders and fans of the game.
+<!-- content here-->
 
-## Latest News
-[Latest News](./news.md)
-
-## Important Pages
-[Links](./links.md)
-
-## Want to Help Improve the Wiki?
-Anyone is welcome to contribute to the wiki. If you want to become a contributor, please register (although anonymous editing is also possible), and check out the [work needed page](./work-needed.md). If you plan on making significant changes, it's recommended you read the [style guidelines](./style-guidelines.md) first.
-
-## Expansion Content
-- [Expansion Pack 1](./dlc/expansion1.md)
-- [Expansion Pack 2](./dlc/expansion2.md)
+|3|100px|10px}}
+</pre>
