@@ -1,71 +1,27 @@
-## Getting started
-* [Beginner's guide](#)
-* [Tutorial videos](#)
-* [Vickypedia](#)
-* [Countries](#)
-* [Keyboard shortcuts](#)
-* [User interface](#)
+| Начало работы | Население | Законы и Технологии |
+|---|---|---|
+| 📚 [Руководство для начинающих](link) | 👨‍👩‍👧‍👦 [Население](link) | 🏛️ [Институты](link) |
+| 📹 [Видеоуроки](link) | 👩‍🔧 [Профессии](link) | ⚖️ [Законы](link) |
+| 📘 [Википедия](link) | 📊 [Уровень жизни](link) | 📜 [Постановления](link) |
+| 🌍 [Страны](link) | 👤 [Персонажи](link) | 💻 [Технологии](link) |
+| ⌨️ [Горячие клавиши](link) | | |
 
-## Pops
-* [Pops](#)
-* [Professions](#)
-* [Standard of living](#)
-* [Characters](#)
+| Экономика | Дипломатия | Военное дело |
+|---|---|---|
+| 💰 [Казна](link) | 🤝 [Дипломатия](link) | ⚔️ [Обзор военных действий](link) |
+| 📈 [Рынок](link) | 📜 [Дипломатические действия](link) | 🎖️ [Командиры](link) |
+| 🏗️ [Постройки](link) | 🤝 [Дипломатическая игра](link) | ⚔️ [Сухопутная война](link) |
+| 🏭 [Методы производства](link) | 📄 [Подданные](link) | ⚓ [Морская война](link) |
+| 🛒 [Товары](link) | 📈 [Ранг](link) | 🏁 [Завершение войн](link) |
+| 📦 [Торговля](link) | ⚔️ [Цели войны](link) | ⛺ [Казармы и базы ВМС](link) |
+| | | ⚔️ [Мобилизация](link) |
 
-## Laws and Technology
-* [Institutions](#)
-* [Laws](#)
-* [Decrees](#)
-* [Technology](#)
-
-## Economy
-* [Treasury](#)
-* [Market](#)
-* [Buildings](#)
-* [Production methods](#)
-* [Goods](#)
-* [Trade](#)
-  * [Trade routes](#)
-  * [Shipping lanes](#)
-
-## Diplomacy
-* [Diplomacy](#)
-* [Diplomatic action](#)
-* [Diplomatic play](#)
-* [Subjects](#)
-* [Rank](#)
-* [Wargoals](#)
-
-## Warfare and Military
-* [Warfare overview](#)
-* [Commanders](#)
-* [Land warfare](#)
-* [Naval warfare](#)
-* [Ending wars](#)
-* [Barracks & naval bases](#)
-* [Conscription](#)
-
-## Internal politics
-* [Elections](#)
-* [Political party](#)
-* [Political movement](#)
-* [Revolutions](#)
-* [Interest groups](#)
-* [Ideology](#)
-
-## Other
-* [State](#)
-* [Infrastructure](#)
-* [Migration](#)
-* [Colonization](#)
-* [Capacities](#)
-* [Events](#)
-* [Journal](#)
-
-## Misc.
-* [Modding](#)
-* [Downloadable content](#)
-* [Developer diaries](#)
-* [Achievements](#)
-* [Patches](#)
-* [Console commands](#)
+| Внутренняя политика | Прочее | Разное |
+|---|---|---|
+| 🗳️ [Выборы](link) | 🏢 [Государство](link) | 🛠️ [Моддинг](link) |
+| 📜 [Политические партии](link) | 🛣️ [Инфраструктура](link) | 📦 [Дополнения](link) |
+| 📢 [Политические движения](link) | 🚜 [Миграция](link) | 📰 [Дневники разработчиков](link) |
+| 🔄 [Революции](link) | 🏞️ [Колонизация](link) | 🏆 [Достижения](link) |
+| 💼 [Интересные группы](link) | 📈 [Вместимость](link) | 📄 [Патчи](link) |
+| 💡 [Идеология](link) | 📅 [События](link) | 💻 [Команды консоли](link) |
+| | | |
