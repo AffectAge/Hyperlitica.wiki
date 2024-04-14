@@ -1,5 +1,5 @@
 ![](https://github.com/AffectAge/Hyperlitica/blob/main/src/wiki/icons/general/menu_startgame.png)
-
+![](https://github.com/AffectAge/Hyperlitica/blob/main/src/wiki/icons/general/menu_button_newbies.png)
 - 📚 [Руководство для начинающих](link)
 - 📘 [Литература](link)
 - 👨‍💼 [Администрация](link)
