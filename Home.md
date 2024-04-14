@@ -13,14 +13,11 @@
 
 
 ![](https://github.com/AffectAge/Hyperlitica/blob/main/src/wiki/icons/general/menu_population.png) 
-- 👨‍👩‍👧‍👦 [Население](link)
-- 👍 [Довольство](link)
-- 🍏 [Пища](link)
-- 🏠 [Жильё](link)
-- 📊 [Потребности](link)
+![](https://github.com/AffectAge/Hyperlitica/blob/main/src/wiki/icons/general/menu_button_population.png)
+![](https://github.com/AffectAge/Hyperlitica/blob/main/src/wiki/icons/general/menu_button_needs.png)
 
 ![](https://github.com/AffectAge/Hyperlitica/blob/main/src/wiki/icons/general/menu_technology.png) 
-- 💻 [Технологии](link)
+![](https://github.com/AffectAge/Hyperlitica/blob/main/src/wiki/icons/general/menu_button_techs.png)
 
 ![](https://github.com/AffectAge/Hyperlitica/blob/main/src/wiki/icons/general/menu_culture.png) 
 - 📜 [Социальные институты](link)
