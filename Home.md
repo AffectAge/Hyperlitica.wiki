@@ -1,4 +1,4 @@
-**Начало игры** 
+![](https://github.com/AffectAge/Hyperlitica/blob/main/src/wiki/icons/general/menu_startgame.png)
 
 - 📚 [Руководство для начинающих](link)
 - 📘 [Литература](link)
