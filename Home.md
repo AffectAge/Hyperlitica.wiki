@@ -3,10 +3,6 @@
 ![](https://github.com/AffectAge/Hyperlitica/blob/main/src/wiki/icons/general/menu_button_books.png)
 ![](https://github.com/AffectAge/Hyperlitica/blob/main/src/wiki/icons/general/menu_button_administration.png)
 ![](https://github.com/AffectAge/Hyperlitica/blob/main/src/wiki/icons/general/menu_button_vk.png)
-- 📚 [Руководство для начинающих](link)
-- 📘 [Литература](link)
-- 👨‍💼 [Администрация](link)
-- 📄 [Группа Вконтакте](link)
 
 ![](https://github.com/AffectAge/Hyperlitica/blob/main/src/wiki/icons/general/menu_information.png)
 
