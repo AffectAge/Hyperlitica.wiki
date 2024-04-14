@@ -5,7 +5,7 @@
 - 👨‍💼 [Администрация](link)
 - 📄 [Группа Вконтакте](link)
 
-**Информация** 
+![](https://github.com/AffectAge/Hyperlitica/blob/main/src/wiki/icons/general/menu_information.png)
 
 - 🎓 [Список игроков](link)
 - 🌍 [Список стран](link)
@@ -14,24 +14,24 @@
 - 🪬 [Список религий](link)
 
 
-**Население** 
+![](https://github.com/AffectAge/Hyperlitica/blob/main/src/wiki/icons/general/menu_population.png) 
 - 👨‍👩‍👧‍👦 [Население](link)
 - 👍 [Довольство](link)
 - 🍏 [Пища](link)
 - 🏠 [Жильё](link)
 - 📊 [Потребности](link)
 
-**Технологии**
+![](https://github.com/AffectAge/Hyperlitica/blob/main/src/wiki/icons/general/menu_technology.png) 
 - 💻 [Технологии](link)
 
-**Культура**
+![](https://github.com/AffectAge/Hyperlitica/blob/main/src/wiki/icons/general/menu_culture.png) 
 - 📜 [Социальные институты](link)
 - ⚱️ [Культуры](link)
 
-**Религия**
+![](https://github.com/AffectAge/Hyperlitica/blob/main/src/wiki/icons/general/menu_religion.png) 
 - 🪬 [Религии](link)
 
-**Экономика** 
+![](https://github.com/AffectAge/Hyperlitica/blob/main/src/wiki/icons/general/menu_economy.png) 
 - 💰 [Бюджет](link)
 - 📈 [Рынок](link)
 - 🏗️ [Постройки](link)
@@ -39,12 +39,12 @@
 - 🛒 [Товары](link)
 - 📦 [Торговля](link)
 
-**Дипломатия** 
+![](https://github.com/AffectAge/Hyperlitica/blob/main/src/wiki/icons/general/menu_diplomacy.png)  
 - 🤝 [Дипломатия](link)
 - 🤝 [Организации](link)
 - ⚔️ [Цели войны](link)
 
-**Военное дело**
+![](https://github.com/AffectAge/Hyperlitica/blob/main/src/wiki/icons/general/menu_army.png) 
 - ⚔️ [Сухопутная война](link)
 - ⚓ [Морская война](link)
 - 🏁 [Завершение войн](link)
@@ -52,7 +52,7 @@
 - ⚔️ [Мобилизация](link)
 - 🥷 [Спецслужбы](link)
 
-**Внутренняя политика** 
+![](https://github.com/AffectAge/Hyperlitica/blob/main/src/wiki/icons/general/menu_internalpolitic.png) 
 - ♟️ [Форма правления](link)
 - 🏴 [Государственное устройство](link)
 - 🗳️ [Выборы](link)
@@ -63,7 +63,7 @@
 - 🔥 [Революции](link)
 - 💡 [Идеология](link)
 
-**Прочее** 
+![](https://github.com/AffectAge/Hyperlitica/blob/main/src/wiki/icons/general/menu_other.png) 
 - 🏞️ [Колонизация](link)
 - ⛏️ [Археология](link)
 - 📅 [События](link)
