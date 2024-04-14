@@ -5,12 +5,11 @@
 ![](https://github.com/AffectAge/Hyperlitica/blob/main/src/wiki/icons/general/menu_button_vk.png)
 
 ![](https://github.com/AffectAge/Hyperlitica/blob/main/src/wiki/icons/general/menu_information.png)
-
-- 🎓 [Список игроков](link)
-- 🌍 [Список стран](link)
-- 🇺🇳 [Список организаций](link)
-- ⚱️ [Список культур](link)
-- 🪬 [Список религий](link)
+![](https://github.com/AffectAge/Hyperlitica/blob/main/src/wiki/icons/general/menu_button_playerlist.png)
+![](https://github.com/AffectAge/Hyperlitica/blob/main/src/wiki/icons/general/menu_button_countrylist.png)
+![](https://github.com/AffectAge/Hyperlitica/blob/main/src/wiki/icons/general/menu_button_organizationlist.png)
+![](https://github.com/AffectAge/Hyperlitica/blob/main/src/wiki/icons/general/menu_button_culturelist.png)
+![](https://github.com/AffectAge/Hyperlitica/blob/main/src/wiki/icons/general/menu_button_religionlist.png)
 
 
 ![](https://github.com/AffectAge/Hyperlitica/blob/main/src/wiki/icons/general/menu_population.png) 
